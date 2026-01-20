@@ -1,0 +1,119 @@
+body {
+  margin: 0;
+
+  display: flex;
+
+  flex-direction: column;
+
+  align-items: center;
+}
+
+.notes-container {
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 5px;
+
+  font-family: "Georgia", serif;
+
+  font-size: 14px;
+
+  width: 100%;
+
+  max-width: 396px;
+}
+
+.input-form {
+  display: flex;
+
+  flex-direction: column;
+
+  width: 100%;
+
+  max-width: 400px;
+}
+
+.form-control {
+  padding: 10px;
+
+  margin-bottom: 10px;
+
+  box-sizing: border-box;
+}
+
+.note-card {
+  display: flex;
+
+  flex-direction: column;
+
+  box-sizing: border-box;
+
+  text-align: left;
+
+  gap: 3px;
+
+  margin-top: 5px;
+
+  width: 100%;
+
+  max-width: 396px;
+
+  border: 2px solid rgb(123, 164, 252);
+
+  border-radius: 2px;
+
+  background-color: rgb(216, 239, 243);
+
+  text-decoration: none;
+
+  color: inherit;
+
+  position: relative;
+}
+
+.note-card:hover {
+  cursor: pointer;
+
+  box-shadow: 3px 3px 1px 1px grey;
+}
+
+.note-description {
+  display: inline-block;
+
+  overflow: hidden;
+
+  text-overflow: ellipsis;
+
+  white-space: nowrap;
+
+  font-size: 12px;
+}
+
+.low-opacity {
+  opacity: 0.7;
+}
+
+.borderless {
+  border: none;
+
+  outline: none;
+
+  background: transparent;
+}
+
+.bigger-height {
+  height: 200px;
+}
+
+.delete-btn {
+  position: absolute;
+
+  right: 10px;
+
+  color: red;
+}
+
+.delete-btn:hover {
+  color: rgb(186, 1, 1);
+}

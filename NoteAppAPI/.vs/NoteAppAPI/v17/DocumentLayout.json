@@ -1,0 +1,182 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\IT_study\\API_note_app\\NoteAppAPI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DBCF1BD2-E9F6-43AF-9B1F-BC36DD24D49F}|NoteAppAPI\\NoteAppAPI.csproj|d:\\it_study\\api_note_app\\noteappapi\\noteappapi\\controllers\\notecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DBCF1BD2-E9F6-43AF-9B1F-BC36DD24D49F}|NoteAppAPI\\NoteAppAPI.csproj|solutionrelative:noteappapi\\controllers\\notecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DBCF1BD2-E9F6-43AF-9B1F-BC36DD24D49F}|NoteAppAPI\\NoteAppAPI.csproj|d:\\it_study\\api_note_app\\noteappapi\\noteappapi\\models\\note.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DBCF1BD2-E9F6-43AF-9B1F-BC36DD24D49F}|NoteAppAPI\\NoteAppAPI.csproj|solutionrelative:noteappapi\\models\\note.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DBCF1BD2-E9F6-43AF-9B1F-BC36DD24D49F}|NoteAppAPI\\NoteAppAPI.csproj|d:\\it_study\\api_note_app\\noteappapi\\noteappapi\\services\\inoteservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DBCF1BD2-E9F6-43AF-9B1F-BC36DD24D49F}|NoteAppAPI\\NoteAppAPI.csproj|solutionrelative:noteappapi\\services\\inoteservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DBCF1BD2-E9F6-43AF-9B1F-BC36DD24D49F}|NoteAppAPI\\NoteAppAPI.csproj|d:\\it_study\\api_note_app\\noteappapi\\noteappapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DBCF1BD2-E9F6-43AF-9B1F-BC36DD24D49F}|NoteAppAPI\\NoteAppAPI.csproj|solutionrelative:noteappapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DBCF1BD2-E9F6-43AF-9B1F-BC36DD24D49F}|NoteAppAPI\\NoteAppAPI.csproj|d:\\it_study\\api_note_app\\noteappapi\\noteappapi\\data\\notesdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DBCF1BD2-E9F6-43AF-9B1F-BC36DD24D49F}|NoteAppAPI\\NoteAppAPI.csproj|solutionrelative:noteappapi\\data\\notesdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DBCF1BD2-E9F6-43AF-9B1F-BC36DD24D49F}|NoteAppAPI\\NoteAppAPI.csproj|d:\\it_study\\api_note_app\\noteappapi\\noteappapi\\services\\noteservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DBCF1BD2-E9F6-43AF-9B1F-BC36DD24D49F}|NoteAppAPI\\NoteAppAPI.csproj|solutionrelative:noteappapi\\services\\noteservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DBCF1BD2-E9F6-43AF-9B1F-BC36DD24D49F}|NoteAppAPI\\NoteAppAPI.csproj|d:\\it_study\\api_note_app\\noteappapi\\noteappapi\\repositories\\noterepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DBCF1BD2-E9F6-43AF-9B1F-BC36DD24D49F}|NoteAppAPI\\NoteAppAPI.csproj|solutionrelative:noteappapi\\repositories\\noterepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DBCF1BD2-E9F6-43AF-9B1F-BC36DD24D49F}|NoteAppAPI\\NoteAppAPI.csproj|d:\\it_study\\api_note_app\\noteappapi\\noteappapi\\repositories\\inoterepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DBCF1BD2-E9F6-43AF-9B1F-BC36DD24D49F}|NoteAppAPI\\NoteAppAPI.csproj|solutionrelative:noteappapi\\repositories\\inoterepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DBCF1BD2-E9F6-43AF-9B1F-BC36DD24D49F}|NoteAppAPI\\NoteAppAPI.csproj|d:\\it_study\\api_note_app\\noteappapi\\noteappapi\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{DBCF1BD2-E9F6-43AF-9B1F-BC36DD24D49F}|NoteAppAPI\\NoteAppAPI.csproj|solutionrelative:noteappapi\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DBCF1BD2-E9F6-43AF-9B1F-BC36DD24D49F}|NoteAppAPI\\NoteAppAPI.csproj|d:\\it_study\\api_note_app\\noteappapi\\noteappapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{DBCF1BD2-E9F6-43AF-9B1F-BC36DD24D49F}|NoteAppAPI\\NoteAppAPI.csproj|solutionrelative:noteappapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "NoteService.cs",
+              "DocumentMoniker": "D:\\IT_study\\API_note_app\\NoteAppAPI\\NoteAppAPI\\Services\\NoteService.cs",
+              "RelativeDocumentMoniker": "NoteAppAPI\\Services\\NoteService.cs",
+              "ToolTip": "D:\\IT_study\\API_note_app\\NoteAppAPI\\NoteAppAPI\\Services\\NoteService.cs",
+              "RelativeToolTip": "NoteAppAPI\\Services\\NoteService.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAYwC0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-13T07:32:06.531Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "INoteService.cs",
+              "DocumentMoniker": "D:\\IT_study\\API_note_app\\NoteAppAPI\\NoteAppAPI\\Services\\INoteService.cs",
+              "RelativeDocumentMoniker": "NoteAppAPI\\Services\\INoteService.cs",
+              "ToolTip": "D:\\IT_study\\API_note_app\\NoteAppAPI\\NoteAppAPI\\Services\\INoteService.cs",
+              "RelativeToolTip": "NoteAppAPI\\Services\\INoteService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-13T07:29:10.624Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "NoteRepository.cs",
+              "DocumentMoniker": "D:\\IT_study\\API_note_app\\NoteAppAPI\\NoteAppAPI\\Repositories\\NoteRepository.cs",
+              "RelativeDocumentMoniker": "NoteAppAPI\\Repositories\\NoteRepository.cs",
+              "ToolTip": "D:\\IT_study\\API_note_app\\NoteAppAPI\\NoteAppAPI\\Repositories\\NoteRepository.cs",
+              "RelativeToolTip": "NoteAppAPI\\Repositories\\NoteRepository.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAYwDIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-13T06:51:13.288Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "INoteRepository.cs",
+              "DocumentMoniker": "D:\\IT_study\\API_note_app\\NoteAppAPI\\NoteAppAPI\\Repositories\\INoteRepository.cs",
+              "RelativeDocumentMoniker": "NoteAppAPI\\Repositories\\INoteRepository.cs",
+              "ToolTip": "D:\\IT_study\\API_note_app\\NoteAppAPI\\NoteAppAPI\\Repositories\\INoteRepository.cs",
+              "RelativeToolTip": "NoteAppAPI\\Repositories\\INoteRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-13T06:47:59.064Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\IT_study\\API_note_app\\NoteAppAPI\\NoteAppAPI\\Program.cs",
+              "RelativeDocumentMoniker": "NoteAppAPI\\Program.cs",
+              "ToolTip": "D:\\IT_study\\API_note_app\\NoteAppAPI\\NoteAppAPI\\Program.cs",
+              "RelativeToolTip": "NoteAppAPI\\Program.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAowBkAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-13T05:02:34.037Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Note.cs",
+              "DocumentMoniker": "D:\\IT_study\\API_note_app\\NoteAppAPI\\NoteAppAPI\\Models\\Note.cs",
+              "RelativeDocumentMoniker": "NoteAppAPI\\Models\\Note.cs",
+              "ToolTip": "D:\\IT_study\\API_note_app\\NoteAppAPI\\NoteAppAPI\\Models\\Note.cs",
+              "RelativeToolTip": "NoteAppAPI\\Models\\Note.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-13T06:06:01.765Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "NotesDbContext.cs",
+              "DocumentMoniker": "D:\\IT_study\\API_note_app\\NoteAppAPI\\NoteAppAPI\\Data\\NotesDbContext.cs",
+              "RelativeDocumentMoniker": "NoteAppAPI\\Data\\NotesDbContext.cs",
+              "ToolTip": "D:\\IT_study\\API_note_app\\NoteAppAPI\\NoteAppAPI\\Data\\NotesDbContext.cs",
+              "RelativeToolTip": "NoteAppAPI\\Data\\NotesDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-13T06:10:11.583Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "NoteController.cs",
+              "DocumentMoniker": "D:\\IT_study\\API_note_app\\NoteAppAPI\\NoteAppAPI\\Controllers\\NoteController.cs",
+              "RelativeDocumentMoniker": "NoteAppAPI\\Controllers\\NoteController.cs",
+              "ToolTip": "D:\\IT_study\\API_note_app\\NoteAppAPI\\NoteAppAPI\\Controllers\\NoteController.cs",
+              "RelativeToolTip": "NoteAppAPI\\Controllers\\NoteController.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAAgwCgAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-13T07:42:50.17Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "D:\\IT_study\\API_note_app\\NoteAppAPI\\NoteAppAPI\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "NoteAppAPI\\appsettings.Development.json",
+              "ToolTip": "D:\\IT_study\\API_note_app\\NoteAppAPI\\NoteAppAPI\\appsettings.Development.json",
+              "RelativeToolTip": "NoteAppAPI\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-01-13T08:06:36.994Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\IT_study\\API_note_app\\NoteAppAPI\\NoteAppAPI\\appsettings.json",
+              "RelativeDocumentMoniker": "NoteAppAPI\\appsettings.json",
+              "ToolTip": "D:\\IT_study\\API_note_app\\NoteAppAPI\\NoteAppAPI\\appsettings.json",
+              "RelativeToolTip": "NoteAppAPI\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-01-13T06:19:01.363Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
