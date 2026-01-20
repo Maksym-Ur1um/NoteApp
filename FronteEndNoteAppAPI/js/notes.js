@@ -61,8 +61,7 @@ CreateButton.addEventListener("click", async () => {
 
     Title.value = "";
     Description.value = "";
-  } 
-  catch {
+  } catch {
     return;
   }
 });

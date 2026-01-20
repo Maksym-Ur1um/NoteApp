@@ -8,11 +8,11 @@ const id = urlParams.get("id");
 const noteTitle = document.getElementById("note-title");
 const noteDescription = document.getElementById("note-description");
 
-const loadData = async() => {
+const loadData = async () => {
   const note = await notesApi.getById(id);
   noteTitle.value = note.title;
   noteDescription.value = note.description;
-}
+};
 
 loadData();
 
@@ -23,4 +23,3 @@ editBtn.addEventListener("click", async () => {
   await notesApi.editNote(id, title, description);
   window.location.href = "notes.html";
 });
-
