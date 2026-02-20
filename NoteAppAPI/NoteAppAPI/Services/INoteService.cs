@@ -6,7 +6,7 @@
         {
             Task AddNote(Note note);
             Task<List<Note>> GetAllNotes();
-            Task<Note> GetNoteById(int id);
+            Task<Note?> GetNoteById(int id);
             Task UpdateNote(Note note);
             Task DeleteNote(int id);
         }

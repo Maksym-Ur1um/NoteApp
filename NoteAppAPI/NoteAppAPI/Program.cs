@@ -1,6 +1,6 @@
 using Microsoft.EntityFrameworkCore;
 using NoteAppAPI.Data;
-using NoteAppAPI.Repositories;
+using NoteAppAPI.Data.Repositories;
 using NoteAppAPI.Services;
 
 var builder = WebApplication.CreateBuilder(args);
@@ -14,7 +14,6 @@ builder.Services.AddControllers();
 
 builder.Services.AddScoped<INoteRepository, NoteRepository>();
 builder.Services.AddScoped<INoteService, NoteService>();
-
 
 builder.Services.AddEndpointsApiExplorer();
 builder.Services.AddSwaggerGen();

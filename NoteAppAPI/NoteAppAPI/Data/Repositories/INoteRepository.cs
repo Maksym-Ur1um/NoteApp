@@ -1,6 +1,6 @@
 ﻿using NoteAppAPI.Models;
 
-namespace NoteAppAPI.Repositories
+namespace NoteAppAPI.Data.Repositories
 {
     public interface INoteRepository
     {

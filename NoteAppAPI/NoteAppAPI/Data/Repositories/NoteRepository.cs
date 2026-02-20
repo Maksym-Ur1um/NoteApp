@@ -2,7 +2,7 @@
 using NoteAppAPI.Data;
 using NoteAppAPI.Models;
 
-namespace NoteAppAPI.Repositories
+namespace NoteAppAPI.Data.Repositories
 {
     public class NoteRepository : INoteRepository
     {
@@ -31,7 +31,7 @@ namespace NoteAppAPI.Repositories
 
         public async Task<List<Note>> GetAllNotes()
         {
-            List<Note> notes = await _dbContext.Notes.ToListAsync();
+            List<Note> notes = await _dbContext.Notes.AsNoTracking().ToListAsync();
             return notes;
         }
 

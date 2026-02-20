@@ -26,18 +26,20 @@ namespace NoteAppAPI.Controllers
         [HttpGet("{id}")]
         public async Task<IActionResult> GetNoteById(int id)
         {
-            try
+            Note? note = await _noteService.GetNoteById(id);
+            if (note == null)
             {
-                Note note = await _noteService.GetNoteById(id);
-                return Ok(note);
-            } catch (Exception ex)
-            {
-                return NotFound(ex.Message);
+                return NotFound($"Note with ID {id} not found.");
             }
+            return Ok(note);
         }
         [HttpPost]
         public async Task<IActionResult> AddNote([FromBody]Note note)
         {
+            if (!ModelState.IsValid)
+            {
+                return BadRequest(ModelState);
+            }
             note.CreatedAt = DateTime.UtcNow;
             await _noteService.AddNote(note);
             return CreatedAtAction(nameof(GetNoteById), new { id = note.Id }, note);

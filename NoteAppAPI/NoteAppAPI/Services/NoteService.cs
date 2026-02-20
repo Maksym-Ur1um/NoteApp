@@ -1,5 +1,5 @@
-﻿using NoteAppAPI.Models;
-using NoteAppAPI.Repositories;
+﻿using NoteAppAPI.Data.Repositories;
+using NoteAppAPI.Models;
 
 namespace NoteAppAPI.Services
 {
@@ -31,10 +31,6 @@ namespace NoteAppAPI.Services
         public async Task<Note> GetNoteById(int id)
         {
             Note? note = await _noteRepository.GetNoteById(id);
-            if(note == null)
-            {
-                throw new Exception("Invalid Id");
-            }
             return note;
         }
         public async Task UpdateNote(Note note)
